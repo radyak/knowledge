@@ -72,13 +72,19 @@ A plumber won't need a 50-page manual to a plumber to install a sink. Instead, h
 
 ---
 
-## 🅰️ Angular: CLI Conventions in Action
+## 🅰️ Some Angular examples
+
+Project Structure Conventions
+
+--
+
+### 🅰️ Component Structure
 
 ```bash
 ng generate component dashboard/user-card
 ```
 
-Automatically creates:
+automatically creates:
 
 ```
 dashboard/
@@ -93,7 +99,7 @@ dashboard/
 
 --
 
-## 🅰️ Angular: Naming Conventions
+### 🅰️ File Naming
 
 | File suffix | Purpose |
 |---|---|
@@ -108,59 +114,7 @@ Any Angular dev instantly knows *what* a file does from its name alone.
 
 --
 
-## 🅰️ Angular: With vs. Without Convention
-
-**❌ Without Convention**
-
-```typescript
-@Component({
-  selector: 'foo-bar',
-  templateUrl: './weird-name.html',
-  styleUrls: ['./strange-style.css']
-})
-export class Xyz {}  // What does this do?
-```
-
-**✅ With Convention**
-
-```typescript
-@Component({
-  selector: 'app-user-card',
-  templateUrl: './user-card.component.html',
-  styleUrls: ['./user-card.component.css']
-})
-export class UserCardComponent {}  // Crystal clear.
-```
-
---
-
-## 🅰️ Angular: Lazy Loading Convention
-
-**Without convention** — explicit, verbose:
-
-```typescript
-{
-  path: 'dashboard',
-  loadChildren: () =>
-    import('./dashboard/dashboard.module')
-      .then(m => m.DashboardModule)
-}
-```
-
-**With convention** — standalone component default export:
-
-```typescript
-{
-  path: 'dashboard',
-  loadComponent: () => import('./dashboard/dashboard.component')
-}
-```
-
-Convention: *the default export of the file **is** the component.* No `.then()` needed.
-
---
-
-## 🅰️ Angular: Folder Structure Convention
+### 🅰️ Folder Structure
 
 ```
 src/app/
