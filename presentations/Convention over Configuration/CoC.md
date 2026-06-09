@@ -161,15 +161,9 @@ Every Angular dev knows where to look — **no README required**.
 
 ---
 
-## 💡 Key Takeaway
-
-> *"Every line of configuration is a line that has to be read, understood, and maintained."*
-
-**Convention eliminates the configuration that doesn't need to exist.**
-
----
-
 ## Summary
+
+<div style="font-size: 0.65em">
 
 | | Convention | Configuration |
 |---|---|---|
@@ -179,8 +173,17 @@ Every Angular dev knows where to look — **no README required**.
 | **Discoverability** | ✅ Predictable | ⚠️ Requires docs |
 | **Flexibility** | ⚠️ Bounded | ✅ Unlimited |
 
+</div>
+
 🏗️ **Configure only when you must. Convention is the default.**
 
+--
+
+## 💡 Key Takeaway
+
+> *"Every custom line of custom code is a line that requires time, mental load, maintenance."*
+
+**Convention eliminates the configuration that doesn't need to exist.**
 
 ---
 
