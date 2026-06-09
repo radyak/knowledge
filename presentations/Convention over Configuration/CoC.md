@@ -131,59 +131,33 @@ Every Angular dev knows where to look — **no README required**.
 
 ---
 
-## ⚠️ Where It Doesn't Fit
+## ⚠️ Where It Doesn't Fit (I)
 
-Convention over configuration has real limits.
-
---
-
-## ⚠️ Highly Custom Domain Logic
-
-If your domain is genuinely unique — e.g., a DSL for financial instruments — no existing convention maps cleanly to your concepts.
-
-**Forcing a framework's conventions onto novel problems produces awkward code.**
-
-Convention works best when the problem domain is well-understood.
+| Situation | Why conventions fall short |
+|---|---|
+| 🧩 **Custom domain logic** | No existing convention maps cleanly to genuinely novel problems |
+| 🏦 **Strict compliance** | Auditors require explicit, documented decisions — not implicit defaults |
 
 --
 
-## ⚠️ Strict Compliance Requirements
+## ⚠️ Where It Doesn't Fit (II)
 
-Regulated industries (banking, healthcare, aviation) sometimes require **explicit, auditable configuration** — implicit defaults are not acceptable when auditors need to see every decision documented.
-
-Convention is fine for app structure; explicit config is required for security policies, data retention rules, and access controls.
-
---
-
-## ⚠️ Cross-Framework / Polyglot Teams
-
-When a team works across Angular, React, and Vue simultaneously, each framework's conventions **conflict with each other**.
-
-Imposing one project's conventions on another creates confusion rather than clarity.
-
---
-
-## ⚠️ When the Convention Is Wrong for You
-
-Conventions are *opinions*. If Angular's module boundary conventions don't fit your micro-frontend strategy, **break the convention deliberately** — and document why.
-
-> *"Follow the convention until you can't — then diverge explicitly."*
+| Situation | Why conventions fall short |
+|---|---|
+| 🔀 **Polyglot teams** | Each framework's conventions conflict, creating confusion across codebases |
+| 🎯 **Wrong fit** | Conventions are opinions — diverge deliberately and document why |
 
 ---
 
 ## 📋 How to Apply It
 
-🔧 **Use the CLI** — `ng generate` enforces conventions automatically
+📂 **Stick to established structure** — resist inventing new patterns without cause
 
-📂 **Stick to framework structure** — resist inventing new patterns without cause
-
-📚 **Write a `CONVENTIONS.md`** — capture team-specific decisions in one place
+📚 **Document conventions** — capture team-specific decisions in one place
 
 🤖 **Enforce via tooling** — ESLint rules, Prettier, `ng lint`, pre-commit hooks
 
 💬 **Make exceptions explicit** — a divergence needs a comment and a reason
-
-🧑‍🏫 **Onboard via conventions** — teach the "why" behind each pattern, not just the rule
 
 ---
 
