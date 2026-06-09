@@ -40,8 +40,7 @@ A plumber won't need a 50-page manual to a plumber to install a sink. Instead, h
 | Benefit | Impact |
 |---|---|
 | ⚡ Faster onboarding | New devs follow patterns, not docs |
-| 🧠 Less decision fatigue | Skip bikeshedding on names and structure |
-| 📦 Less boilerplate | Write intent, not plumbing |
+| 🧠 Less decision fatigue | Conventions answer certain questions before they're asked |
 
 --
 
@@ -49,74 +48,27 @@ A plumber won't need a 50-page manual to a plumber to install a sink. Instead, h
 
 | Benefit | Impact |
 |---|---|
+| 📦 Less boilerplate | Write intent, not plumbing |
 | 🤝 Team consistency | Everyone navigates the same codebase |
 | 🔄 Easier maintenance | Predictable = maintainable |
 
---
-
-## ⚡ Onboarding Speed
-
-A developer new to your Angular project can navigate it **without a guide** — because Angular CLI conventions are shared knowledge across the entire ecosystem.
-
-> Where is the routing for `Dashboard`?
-> → `dashboard/dashboard-routing.module.ts` — obvious by convention.
-
---
-
-## 🧠 Less Decision Fatigue
-
-Without conventions, every project starts with debates:
-
-- Where do we put shared types?
-- How do we name services?
-- Should tests live next to source or in a `__tests__` folder?
-
-Conventions **answer these questions before they're asked**.
-
 ---
 
-## 😰 Why Teams Are Hesitant
+## 😰 Why Teams Are Hesitant (I)
 
-Convention over configuration isn't universally embraced — here's why:
-
---
-
-## 😰 "It feels like magic"
-
-When Angular registers a service just because it ends with `.service.ts` and is in the right folder, some devs feel **they've lost control**.
-
-*"I don't know why this works — so I don't trust it."*
-
-**Reality:** the "magic" is just well-documented convention. Understanding it builds confidence.
+| Concern | Reality |
+|---|---|
+| 🔮 **"It's magic"** — I don't know why it works | Conventions are well-documented; understanding builds confidence |
+| 📚 **Learning curve** | Feels arbitrary at first — but pays off once internalized |
 
 --
 
-## 📚 Learning Curve
+## 😰 Why Teams Are Hesitant (II)
 
-Conventions **must be learned** before they feel natural.
-
-- Angular's file naming rules
-- Module vs. standalone component patterns
-- Lazy-loading path conventions
-
-Until internalized, conventions feel like **arbitrary constraints**.
-
---
-
-## 🔒 Fear of Lock-in
-
-*"If we rely on Angular CLI conventions, we're locked into Angular."*
-
-**Reality:** conventions are mostly about **internal code organization**. Switching frameworks is rarely blocked by naming conventions — it's blocked by framework APIs.
-
---
-
-## 🏚️ Legacy Codebases
-
-Teams with existing non-conventional structures fear **partial migration**:
-two styles in one repo is worse than either alone.
-
-**Mitigation:** migrate incrementally, lint for new code only, document the transition.
+| Concern | Reality |
+|---|---|
+| 🔒 **Fear of lock-in** | Framework's *APIs* lock you in, not its conventions |
+| 🏚️ **Legacy codebases** — Two styles in one repo is worse than either alone | Migrate incrementally; enforce conventions on new code only |
 
 ---
 
